@@ -20,7 +20,7 @@ This project implements a flight search system with two main components:
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone <repo-url>
 cd MCP-Demo
 ```
 
